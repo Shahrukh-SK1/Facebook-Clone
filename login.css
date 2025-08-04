@@ -1,0 +1,152 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F2F4F7;
+    width: 100%;
+    max-width: 1278px;
+    height: 100vh;
+
+}
+
+img {
+    width: 320px;
+    height: 106px;
+    margin-bottom: -10px;
+}
+
+.left-box .tagline {
+    font-size: 26px;
+    font-weight: 500;
+    padding-left: 28px;
+    padding-top: 0;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 160px;
+
+}
+
+.left-box {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 50%;
+    padding-left: 80px;
+    padding-bottom: 150px;
+    padding-right: 60px;
+}
+
+.login-box {
+    width: 32%;
+}
+
+.form {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 16px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    width: 396px;
+    height: 349px;
+}
+
+.input {
+    font-size: 16px;
+    padding: 15px;
+    width: 100%;
+    border: 1px solid #dddfe2;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    transition: border 0.2s ease;
+}
+
+.input:hover {
+    border: 1px solid #1168da;
+    box-shadow: hsl(214, 100%, 79%) 1px 1px 1px 1px;
+}
+
+.input:focus     {
+   border: 1px solid #1168da;
+   box-shadow: #1877f2;
+   outline: none;
+}
+
+.input:active     {
+   border: 1px solid #1168da;
+   box-shadow: #1877f2;
+   outline: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 11px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    background-color: #1877f2;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+}
+
+.login-btn a {
+    color: #ffffff;
+}
+
+button a {
+    text-decoration: none;
+}
+
+
+.forgot-psw {
+    font-size: 14px;
+    text-align: center;
+    color: #1168da;
+    margin: 10px 0 18px;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid #dddfe2;
+}
+
+.create-btn {
+    width: 50%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    margin-left: 90px;
+    margin-top: 24px;
+    background-color: #42b72a;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+
+}
+
+.create-btn a {
+    color: #ffffff;
+}
+
+.crt-pg {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+.crt-pg a {
+    color: #1c1e21;
+    font-weight: bold;
+    text-decoration: none;
+}
